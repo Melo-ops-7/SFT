@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 训练中间 checkpoint / 合并后的大模型权重 / 超过 GitHub 100MB 上限的大权重文件 / 日志
+output/**/checkpoints/
+output/*merged*/
+output/qwen25-3b-cs-v2-lora/adapter_model.safetensors
+*.log
+*.tmp
