@@ -1,0 +1,30 @@
+{
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "mode": "qlora",
+  "train_samples": 483,
+  "val_samples": 60,
+  "num_epochs": 2.0,
+  "batch_size": 2,
+  "grad_accum": 8,
+  "lr": 0.0001,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "elapsed_seconds": 544.8,
+  "train_metrics": {
+    "train_runtime": 544.2402,
+    "train_samples_per_second": 1.775,
+    "train_steps_per_second": 0.114,
+    "total_flos": 3232353626059776.0,
+    "train_loss": 2.0216768134024834,
+    "epoch": 2.0
+  },
+  "best_eval_metrics": {
+    "eval_loss": 1.8491170406341553,
+    "eval_runtime": 9.6985,
+    "eval_samples_per_second": 6.186,
+    "eval_steps_per_second": 3.093,
+    "epoch": 2.0
+  },
+  "gpu": "Tesla T4"
+}
