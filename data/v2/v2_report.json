@@ -1,0 +1,93 @@
+{
+  "total_samples": 1537,
+  "single_turn": 1187,
+  "multi_turn": 350,
+  "unique_last_replies": 1537,
+  "abs_time_arithmetic_samples": 205,
+  "source_counts": {
+    "v1_diverse_single": 603,
+    "v3_curated_multi": 350,
+    "v3_curated_single": 584
+  },
+  "category_counts": {
+    "product": 234,
+    "order": 217,
+    "logistics": 208,
+    "after_sales": 264,
+    "promotion": 281,
+    "complaint": 235,
+    "service": 98
+  },
+  "difficulty_counts": {
+    "easy": 277,
+    "medium": 703,
+    "hard": 557
+  },
+  "assistant_char_len": {
+    "min": 16,
+    "avg": 81.9,
+    "max": 209
+  },
+  "top_10_last_reply_openings": [
+    [
+      "辛苦您确认了。请您核",
+      20
+    ],
+    [
+      "谢谢您补充进度。请您",
+      17
+    ],
+    [
+      "按付款后72小时计算",
+      17
+    ],
+    [
+      "感谢您说明情况。请您",
+      17
+    ],
+    [
+      "您已经问了三次，很抱",
+      16
+    ],
+    [
+      "按该规则，发货期限是",
+      15
+    ],
+    [
+      "按付款后36小时计算",
+      14
+    ],
+    [
+      "从揽收起算48小时，",
+      14
+    ],
+    [
+      "从揽收起算72小时，",
+      13
+    ],
+    [
+      "按付款后12小时计算",
+      12
+    ]
+  ],
+  "v3_curation_stats": {
+    "kept_multi": 350,
+    "kept_service": 98,
+    "kept_single": 584,
+    "dropped_duplicate": 560,
+    "dropped_template_cap": 146,
+    "dropped_test_token": 10
+  },
+  "cross_source_duplicates_dropped": 0,
+  "splits": {
+    "train": 1295,
+    "val": 119,
+    "test_holdout": 123,
+    "train_multi_turn": 300,
+    "val_multi_turn": 23,
+    "holdout_multi_turn": 27,
+    "normalized_group_overlap_tr_va": 0,
+    "normalized_group_overlap_tr_ho": 0,
+    "normalized_group_overlap_va_ho": 0
+  }
+}
